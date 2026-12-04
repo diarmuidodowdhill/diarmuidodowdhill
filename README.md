@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Diarmuid
 
-<!--
-**diarmuidodowdhill/diarmuidodowdhill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sports scientist (BSc Strength and Conditioning) and published researcher, now moving into analytics engineering. I've worked in strength and conditioning coaching, research and sales, and I'm combining that sports background with data skills.
 
-Here are some ideas to get you started:
+### What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SQL (CS50 SQL)
+- Git and GitHub
+- Python
+- dbt and data modeling
+- Tableau Public
+
+### What I'm building
+
+Projects on sports and wearable data are coming. I'll link them here as they go live.
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/diarmuidodowdhill)
